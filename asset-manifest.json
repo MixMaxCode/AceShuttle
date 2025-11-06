@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/AceShuttle/static/css/main.4f3e9abe.css",
+    "main.js": "/AceShuttle/static/js/main.d30d60ef.js",
+    "static/js/453.94d6f3e2.chunk.js": "/AceShuttle/static/js/453.94d6f3e2.chunk.js",
+    "static/media/3.png": "/AceShuttle/static/media/3.189c08650371ddbcad06.png",
+    "static/media/fontawesome-webfont.svg?v=4.7.0": "/AceShuttle/static/media/fontawesome-webfont.c1e38fd9e0e74ba58f7a.svg",
+    "static/media/fontawesome-webfont.eot": "/AceShuttle/static/media/fontawesome-webfont.8b43027f47b20503057d.eot",
+    "static/media/fontawesome-webfont.ttf?v=4.7.0": "/AceShuttle/static/media/fontawesome-webfont.1e59d2330b4c6deb84b3.ttf",
+    "static/media/1.jpg": "/AceShuttle/static/media/1.c4fa5495108c48c8eb31.jpg",
+    "static/media/fontawesome-webfont.woff?v=4.7.0": "/AceShuttle/static/media/fontawesome-webfont.f691f37e57f04c152e23.woff",
+    "static/media/fontawesome-webfont.woff2?v=4.7.0": "/AceShuttle/static/media/fontawesome-webfont.20fd1704ea223900efa9.woff2",
+    "static/media/bg.jpeg": "/AceShuttle/static/media/bg.39325be6ad340fbbe579.jpeg",
+    "index.html": "/AceShuttle/index.html",
+    "main.4f3e9abe.css.map": "/AceShuttle/static/css/main.4f3e9abe.css.map",
+    "main.d30d60ef.js.map": "/AceShuttle/static/js/main.d30d60ef.js.map",
+    "453.94d6f3e2.chunk.js.map": "/AceShuttle/static/js/453.94d6f3e2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f3e9abe.css",
+    "static/js/main.d30d60ef.js"
+  ]
+}
