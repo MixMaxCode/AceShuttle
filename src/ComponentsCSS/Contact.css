@@ -1,0 +1,92 @@
+.contact-page{
+    background-color: rgb(39, 63, 79);
+    color: rgb(254, 119, 67);
+}
+.contact-page h1{
+    font-size: 4rem;
+    font-weight: bolder;
+    padding-top: 30px;
+}
+.contact-page p{
+    color: rgb(254, 119, 67);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+.contact-page span{
+  color: white;
+}
+
+.booking-form {
+  background: #ffffff;
+  border-radius: 16px;
+  max-width: 720px;
+  margin: auto;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Input, Select, Textarea Fields */
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  font-size: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 100%;
+  transition: all 0.3s ease;
+  background-color: #f9f9f9;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: none;
+  border-color: #fe7743;
+  box-shadow: 0 0 0 4px rgba(254, 119, 67, 0.2);
+  background-color: #fff;
+}
+
+/* Submit Button */
+.booking-form button[type="submit"] {
+  font-size: 18px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: #fe7743;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.booking-form button[type="submit"]:hover {
+  background-color: #e5612d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(254, 119, 67, 0.4);
+}
+
+/* Textarea resize only vertical */
+.booking-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .booking-form {
+    padding: 20px;
+    margin: 100px 20px 40px;
+  }
+
+  .booking-form input,
+  .booking-form select,
+  .booking-form textarea {
+    font-size: 15px;
+    padding: 10px 14px;
+  }
+
+  .booking-form button[type="submit"] {
+    font-size: 16px;
+  }
+}

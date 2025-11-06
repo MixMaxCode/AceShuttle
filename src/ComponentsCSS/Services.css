@@ -1,0 +1,51 @@
+.services-page{
+    background-color: rgb(39, 63, 79);
+    color: rgb(254, 119, 67);
+}
+.services-page h1{
+    font-size: 4rem;
+    font-weight: bolder;
+    padding-top: 30px;
+}
+.services-page p{
+    color: rgb(254, 119, 67);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.services-content{
+    margin-top: 100px;
+}
+.services-content h3{
+    color: rgb(254, 119, 67);
+    font-size: 20px;
+    font-weight: bold;
+}
+.services-content p{
+    text-align: center;
+    padding-block: 20px;
+    max-width: 400px;
+    margin: auto;
+}
+.img-fluid{
+    border-radius: 30px;
+    width: auto;
+}
+.online .book-button{
+    text-decoration: none;
+    font-weight: bold;
+    background-color: rgb(39, 63, 79);
+    max-width: 250px;
+    margin: auto;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+.online .book-button:hover{
+    background-color: white;
+    color: rgb(39, 63, 79);
+}

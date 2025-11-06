@@ -1,0 +1,52 @@
+.pricing-container {
+  background-color: rgb(28, 46, 60);
+  color: rgb(254, 123, 72);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.pricing-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.pricing-line-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.pricing-line {
+  position: relative;
+  height: 2px;
+  background-color: rgb(39, 63, 79);
+  margin: 0 auto;
+}
+
+.dot {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  background-color: rgb(39, 63, 79);
+  border: 3px solid #aaa;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.left-dot {
+  left: 0;
+}
+
+.right-dot {
+  right: 0;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-weight: bold;
+}

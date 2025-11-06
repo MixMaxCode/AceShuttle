@@ -1,0 +1,29 @@
+
+/* Get free Consultation */
+.free-consultation {
+    color: rgb(39, 63, 79);
+    text-transform: capitalize;
+}
+
+.free-consultation h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+.free-consultation a{
+    padding: 10px 26px;
+    border: 2px solid rgb(254, 119, 67);
+    border-radius: 6px;
+    border-radius: 0px 20px 0px 20px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(254, 119, 67);
+    font-weight: 700;
+    font-size: 18px;
+    transition: 0.3s ease-in-out;
+}
+
+.free-consultation a:hover {
+    background-color: white;
+    color: rgb(254, 119, 67);
+}

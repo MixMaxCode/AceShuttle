@@ -1,0 +1,105 @@
+.home-page{
+    background-color: rgb(39, 63, 79);
+    color: rgb(254, 119, 67);
+}
+.home-page h1{
+    font-size: 4rem;
+    font-weight: bolder;
+    padding-top: 30px;
+}
+.home-page p{
+    color: rgb(254, 119, 67);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+.home-page span{
+  color: white;
+}
+
+.SASK-shuttle {
+  background-image: url('../../public/assets/3.png');
+  background-size: cover;
+  background-position: center;
+  height: auto;
+  background-attachment: fixed;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: bold;
+  color: white;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  color: white;
+}
+
+.info-section .info-box {
+  background-color: #121418;
+  color: white;
+  padding-block: 10rem;
+  border: 2px solid rgb(254, 119, 67);
+}
+
+.bg-red {
+  background-color: rgb(254, 119, 67);
+  padding: 2rem;
+}
+
+.circle-icon {
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}   
+
+.SASK-shuttle-section {
+  background-color: #fff;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #333;
+}
+
+.section-text {
+  font-size: 1rem;
+  color: #444;
+  padding-top: 20px;
+  max-width: 500px;
+  line-height: 1.6;
+  margin: auto;
+}
+
+.full-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.learn-more{
+    color: white;
+    background-color: rgb(254, 119, 67);
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid rgb(254, 119, 67);
+    transition: 0.3 ease-in-out;
+}
+.learn-more:hover{
+    color: rgb(254, 119, 67);
+    border: 2px solid rgb(254, 119, 67);
+    background-color: white;
+}
